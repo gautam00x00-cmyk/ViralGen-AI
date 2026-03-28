@@ -11,7 +11,6 @@ It creates engaging marketing text and displays a sample image using a Flask bac
 - 👨‍💻 Developed by: Gautam Singh 💖  
 - 🏢 Company: Infotact Solutions  
 - 🎓 Internship Role: Python Developer Intern  
-- 📅 Domain: Full Stack Web Development (Python + Flask)
 
 ---
 
